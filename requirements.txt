@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+aiohttp
+numpy
+faiss-cpu
+pdfplumber
+sqlalchemy
+pydantic
+python-dotenv
+python-multipart
+
